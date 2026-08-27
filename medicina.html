@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicina General - Veterinaria Huellitas Felices</title>
+        <link rel="icon" type="image/png" href="Accest/img/logo1.png">
+    <link rel="stylesheet" href="Accest/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+ <header class="encabezado">
+    <nav class="navegacion">
+        <a href="index.html">
+            <img src="Accest/img/logo3.png" alt="Logo Veterinaria Huellitas Felices" class="logo-nav">
+        </a>
+
+        <!-- Botón Hamburguesa -->
+        <button class="menu-hamburguesa" id="menuToggle" aria-label="Abrir menú">☰</button>
+
+        <ul class="enlaces-nav" id="enlacesNav">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="medicina.html">Medicina General</a></li>
+            <li><a href="promociones.html">Promociones</a></li>
+            <li><a href="perros.html">Adopciones</a></li>
+            <li><a href="faq.html">Preguntas / Herramientas</a></li>
+            <li><a href="login.html" class="boton-acceso">Iniciar Sesión</a></li>
+        </ul>
+    </nav>
+</header>
+<body>
+    <!-- PEGA AQUÍ EL MISMO <header> EXACTO DE NOSOTROS.HTML -->
+
+    <main class="principal seccion">
+        <h1 class="titulo-seccion">Servicios de Medicina General</h1>
+        
+        <div class="cuadricula-servicios">
+            <div class="tarjeta-servicio">
+                <h3>Vacunación y Desparasitación</h3>
+                <p style="text-align: left; margin-top: 10px;">La prevención es la mejor medicina. Ofrecemos esquemas personalizados:</p>
+                <ul style="text-align: left; margin-left: 20px; margin-top: 10px;">
+                    <li><strong>Cachorros:</strong> Inicio a los 45 días (Parvovirus, Moquillo, Séxtuple).</li>
+                    <li><strong>Gatitos:</strong> Inicio a los 2 meses (Triple Felina y Leucemia).</li>
+                    <li><strong>Adultos:</strong> Refuerzos anuales y profilaxis contra pulgas y garrapatas.</li>
+                </ul>
+            </div>
+
+            <div class="tarjeta-servicio">
+                <h3>Esterilización y Cirugías</h3>
+                <p style="text-align: left; margin-top: 10px;">Procedimientos seguros con anestesia inhalatoria y monitoreo constante.</p>
+                <ul style="text-align: left; margin-left: 20px; margin-top: 10px;">
+                    <li><strong>Pre-operatorio:</strong> Requiere ayuno de 8 horas y análisis de sangre previos.</li>
+                    <li><strong>Procedimiento:</strong> Ovariohisterectomía en hembras y orquiectomía en machos.</li>
+                    <li><strong>Post-operatorio:</strong> Reposo por 7 días, uso de collar isabelino y medicación analgésica.</li>
+                </ul>
+            </div>
+
+            <div class="tarjeta-servicio">
+                <h3>Consultas de Rutina</h3>
+                <p style="text-align: left; margin-top: 10px;">¿Qué incluye un chequeo general anual?</p>
+                <ul style="text-align: left; margin-left: 20px; margin-top: 10px;">
+                    <li>Revisión física completa (ojos, oídos, piel y pelaje).</li>
+                    <li>Auscultación cardíaca y pulmonar.</li>
+                    <li>Control de peso y condición corporal.</li>
+                    <li>Revisión dental y limpieza básica.</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+   <footer class="pie-pagina">
+        <div class="contenedor-pie">
+            <div class="columna-pie">
+                <img src="Accest/img/logo1.png" alt="Logo Mascotas" class="logo-pie">
+            </div>
+            <div class="columna-pie">
+                <h3>SOBRE NOSOTROS</h3>
+                <p>Veterinaria dedicada al bienestar integral de animales de compañía, brindando salud y amor.</p><br>
+                <p>Horarios: Lun - Sáb, 08:00 - 20:00</p>
+                <p>Tel: +591 70000000</p>
+            </div>
+            <div class="columna-pie">
+                <h3>Redes Sociales</h3>
+                <div class="iconos-sociales">
+                    <a href="#" class="icono-social" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="icono-social" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="icono-social" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="icono-social" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="derechos-autor">
+            © 2026 Veterinaria Huellitas Felices | Todos los derechos reservados
+        </div>
+    </footer>
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const toggleBtn = document.getElementById("menuToggle");
+        const navMenu = document.getElementById("enlacesNav");
+
+        if (toggleBtn && navMenu) {
+            toggleBtn.addEventListener("click", function() {
+                navMenu.classList.toggle("activo");
+            });
+        }
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros - Veterinaria Huellitas Felices</title>
+        <link rel="icon" type="image/png" href="Accest/img/logo1.png">
+    <link rel="stylesheet" href="Accest/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+</head>
+<body>
+    <header class="encabezado">
+    <nav class="navegacion">
+        <a href="index.html">
+            <img src="Accest/img/logo3.png" alt="Logo Veterinaria Huellitas Felices" class="logo-nav">
+        </a>
+
+        <!-- Botón Hamburguesa -->
+        <button class="menu-hamburguesa" id="menuToggle" aria-label="Abrir menú">☰</button>
+
+        <ul class="enlaces-nav" id="enlacesNav">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="medicina.html">Medicina General</a></li>
+            <li><a href="promociones.html">Promociones</a></li>
+            <li><a href="perros.html">Adopciones</a></li>
+            <li><a href="faq.html">Preguntas / Herramientas</a></li>
+            <li><a href="login.html" class="boton-acceso">Iniciar Sesión</a></li>
+        </ul>
+    </nav>
+</header>
+    <main class="principal seccion">
+        <h1 class="titulo-seccion">Nuestra Historia y Misión</h1>
+        <p style="text-align: center; margin-bottom: 40px; font-size: 1.1rem;">Fundada en 2015, <strong>Huellitas Felices</strong> nació con el sueño de brindar una atención médica empática y de alta calidad. Nuestra misión es mejorar la calidad de vida de las mascotas mediante medicina preventiva, diagnósticos certeros y mucho amor. Consideramos a cada paciente como parte de nuestra propia familia.</p>
+
+        <h2 class="titulo-seccion">Nuestro Equipo Médico</h2>
+        <div class="cuadricula-servicios">
+            <div class="tarjeta-servicio">
+                <img src="Accest/img/doc1.jpg" alt="Dr. Roberto" style="width: 100px; border-radius: 50%; margin-bottom: 15px;">
+                <h3>Dr. Roberto Méndez</h3>
+                <p><strong>Cirujano Especialista</strong><br>Con más de 10 años de experiencia en cirugías de tejidos blandos y traumatología.</p>
+            </div>
+            <div class="tarjeta-servicio">
+                <img src="Accest/img/doc2.jpg" alt="Dra. Laura" style="width: 100px; border-radius: 50%; margin-bottom: 15px;">
+                <h3>Dra. Laura Salinas</h3>
+                <p><strong>Medicina General y Felina</strong><br>Experta en comportamiento y medicina interna para gatos. ¡Una verdadera cat-lover!</p>
+            </div>
+            <div class="tarjeta-servicio">
+                <img src="Accest/img/doc3.jpg" alt="Dr. Carlos" style="width: 100px; border-radius: 50%; margin-bottom: 15px;">
+                <h3>Dr. Carlos Rivera</h3>
+                <p><strong>Animales Exóticos</strong><br>Especialista en el cuidado de aves, pequeños roedores y reptiles.</p>
+            </div>
+        </div>
+
+        <h2 class="titulo-seccion" style="margin-top: 50px;">Ubicación y Contacto</h2>
+        <div style="background-color: #f9f9f9; padding: 30px; border-radius: 10px; text-align: center;">
+            <p><strong>Dirección:</strong> Av. Principal #1234, Zona Central.</p>
+            <p><strong>Teléfono de Emergencias (24/7):</strong> +591 7000-1111</p>
+            <p><strong>Horarios de Atención:</strong> Lunes a Sábado de 08:00 a 20:00 hrs. Domingos de 09:00 a 14:00 hrs.</p>
+        </div>
+    </main>
+
+    <!-- Pie de Página -->
+    <footer class="pie-pagina">
+        <div class="contenedor-pie">
+            <div class="columna-pie">
+                <img src="Accest/img/logo1.png" alt="Logo Mascotas" class="logo-pie">
+            </div>
+            <div class="columna-pie">
+                <h3>SOBRE NOSOTROS</h3>
+                <p>Veterinaria dedicada al bienestar integral de animales de compañía, brindando salud y amor.</p><br>
+                <p>Horarios: Lun - Sáb, 08:00 - 20:00</p>
+                <p>Tel: +591 70000000</p>
+            </div>
+            <div class="columna-pie">
+                <h3>Redes Sociales</h3>
+                <div class="iconos-sociales">
+    <a href="#" class="icono-social" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+    <a href="#" class="icono-social" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    <a href="#" class="icono-social" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+    <a href="#" class="icono-social" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+</div>
+            </div>
+        </div>
+        <div class="derechos-autor">
+            © 2026 Veterinaria Huellitas Felices | Todos los derechos reservados
+        </div>
+    </footer>
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const toggleBtn = document.getElementById("menuToggle");
+        const navMenu = document.getElementById("enlacesNav");
+
+        if (toggleBtn && navMenu) {
+            toggleBtn.addEventListener("click", function() {
+                navMenu.classList.toggle("activo");
+            });
+        }
+    });
+</script>
+</body>
+</html>

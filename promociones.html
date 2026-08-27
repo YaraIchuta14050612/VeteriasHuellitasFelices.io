@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promociones - Veterinaria Huellitas Felices</title>
+        <link rel="icon" type="image/png" href="Accest/img/logo1.png">
+    <link rel="stylesheet" href="Accest/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .precio { font-size: 1.5rem; color: var(--color-fucsia); font-weight: bold; margin: 15px 0; }
+    </style>
+</head>
+<header class="encabezado">
+    <nav class="navegacion">
+        <a href="index.html">
+            <img src="Accest/img/logo3.png" alt="Logo Veterinaria Huellitas Felices" class="logo-nav">
+        </a>
+
+        <!-- Botón Hamburguesa -->
+        <button class="menu-hamburguesa" id="menuToggle" aria-label="Abrir menú">☰</button>
+
+        <ul class="enlaces-nav" id="enlacesNav">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="medicina.html">Medicina General</a></li>
+            <li><a href="promociones.html">Promociones</a></li>
+            <li><a href="perros.html">Adopciones</a></li>
+            <li><a href="faq.html">Preguntas / Herramientas</a></li>
+            <li><a href="login.html" class="boton-acceso">Iniciar Sesión</a></li>
+        </ul>
+    </nav>
+</header>
+<body>
+    <!-- PEGA AQUÍ EL MISMO <header> EXACTO -->
+
+    <main class="principal seccion">
+        <h1 class="titulo-seccion">Ofertas y Paquetes Especiales</h1>
+        <p style="text-align: center; margin-bottom: 30px;">Aprovecha nuestros paquetes diseñados para cuidar la salud de tu mascota y tu bolsillo.</p>
+
+        <div class="cuadricula-servicios">
+            <div class="tarjeta-servicio">
+                <h3>Paquete "Cachorro Sano"</h3>
+                <p>Ideal para los nuevos integrantes de la familia.</p>
+                <div class="precio">Bs. 250</div>
+                <p>Incluye: 3 vacunas principales, 2 desparasitaciones internas y su primer corte de uñas.</p>
+                <a href="reserva.html" class="boton-primario" style="margin-top: 15px;">Reservar</a>
+            </div>
+
+            <div class="tarjeta-servicio">
+                <h3>Chequeo Geriátrico preventivo</h3>
+                <p>Para perros y gatos mayores de 7 años.</p>
+                <div class="precio">Bs. 350</div>
+                <p>Incluye: Consulta general, perfil bioquímico sanguíneo, ecografía abdominal básica.</p>
+                <a href="reserva.html" class="boton-secundario" style="margin-top: 15px;">Reservar</a>
+            </div>
+
+            <div class="tarjeta-servicio">
+                <h3>Día de Spa & Estética</h3>
+                <p>Mantenimiento de higiene para lucir radiantes.</p>
+                <div class="precio">Bs. 120</div>
+                <p>Incluye: Baño medicado o cosmético, corte de pelo, limpieza de oídos y glándulas.</p>
+                <a href="reserva.html" class="boton-primario" style="margin-top: 15px;">Reservar</a>
+            </div>
+        </div>
+    </main>
+    <footer class="pie-pagina">
+        <div class="contenedor-pie">
+            <div class="columna-pie">
+                <img src="Accest/img/logo1.png" alt="Logo Mascotas" class="logo-pie">
+            </div>
+            <div class="columna-pie">
+                <h3>SOBRE NOSOTROS</h3>
+                <p>Veterinaria dedicada al bienestar integral de animales de compañía, brindando salud y amor.</p><br>
+                <p>Horarios: Lun - Sáb, 08:00 - 20:00</p>
+                <p>Tel: +591 70000000</p>
+            </div>
+            <div class="columna-pie">
+                <h3>Redes Sociales</h3>
+                <div class="iconos-sociales">
+                    <a href="#" class="icono-social" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="icono-social" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="icono-social" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="icono-social" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="derechos-autor">
+            © 2026 Veterinaria Huellitas Felices | Todos los derechos reservados
+        </div>
+    </footer>
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const toggleBtn = document.getElementById("menuToggle");
+        const navMenu = document.getElementById("enlacesNav");
+
+        if (toggleBtn && navMenu) {
+            toggleBtn.addEventListener("click", function() {
+                navMenu.classList.toggle("activo");
+            });
+        }
+    });
+</script>
+</body>
+
+</html>

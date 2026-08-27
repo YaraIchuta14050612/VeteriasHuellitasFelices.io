@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión / Registro - Veterinaria Huellitas Felices</title>
+    <link rel="icon" type="image/png" href="Accest/img/logo1.png">
+    <link rel="stylesheet" href="Accest/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .contenedor-acceso {
+            max-width: 900px;
+            margin: 40px auto;
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        .tarjeta-acceso {
+            flex: 1;
+            min-width: 300px;
+            background-color: #f9f9f9;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+        }
+        .campo-formulario {
+            margin-bottom: 15px;
+        }
+        .campo-formulario label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .campo-formulario input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .correo-generado {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #e8f4f8;
+            border-radius: 5px;
+            color: var(--color-vino);
+            font-weight: bold;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+<header class="encabezado">
+    <nav class="navegacion">
+        <a href="index.html">
+            <img src="Accest/img/logo3.png" alt="Logo Veterinaria Huellitas Felices" class="logo-nav">
+        </a>
+
+        <!-- Botón Hamburguesa -->
+        <button class="menu-hamburguesa" id="menuToggle" aria-label="Abrir menú">☰</button>
+
+        <ul class="enlaces-nav" id="enlacesNav">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="medicina.html">Medicina General</a></li>
+            <li><a href="promociones.html">Promociones</a></li>
+            <li><a href="perros.html">Adopciones</a></li>
+            <li><a href="faq.html">Preguntas / Herramientas</a></li>
+            <li><a href="login.html" class="boton-acceso">Iniciar Sesión</a></li>
+        </ul>
+    </nav>
+</header>
+    <main class="principal seccion">
+        <h1 class="titulo-seccion">Acceso a Clientes y Tutores</h1>
+        
+        <div class="contenedor-acceso">
+            <!-- Formulario de Inicio de Sesión -->
+            <div class="tarjeta-acceso" style="border-top: 5px solid var(--color-vino);">
+                <h2 style="margin-bottom: 20px; color: var(--color-vino);">Iniciar Sesión</h2>
+                <form id="loginForm">
+                    <div class="campo-formulario">
+                        <label for="u">Usuario:</label>
+                        <input type="text" id="u" required placeholder="Ej: yaya">
+                    </div>
+                    <div class="campo-formulario">
+                        <label for="c">Contraseña:</label>
+                        <input type="password" id="c" required placeholder="••••••••">
+                    </div>
+                    <button type="submit" class="boton-primario" style="width: 100%; border: none; cursor: pointer;">Ingresar</button>
+                </form>
+            </div>
+
+            <!-- Formulario de Registro -->
+            <div class="tarjeta-acceso" style="border-top: 5px solid var(--color-celeste);">
+                <h2 style="margin-bottom: 20px; color: var(--color-celeste);">Crear Cuenta</h2>
+                <form id="registroForm">
+                    <div class="campo-formulario">
+                        <label for="n">Nombres:</label>
+                        <input type="text" id="n" required placeholder="Ej: Yara Belen">
+                    </div>
+                    <div class="campo-formulario">
+                        <label for="a">Apellidos:</label>
+                        <input type="text" id="a" required placeholder="Ej: Ichuta Sinka">
+                    </div>
+                    <div class="campo-formulario">
+                        <label for="f">Fecha de Nacimiento:</label>
+                        <input type="date" id="f" required>
+                    </div>
+                    
+                    <div id="cg" class="correo-generado">Correo asignado: (Se generará al registrarte)</div>
+                    <br>
+
+                    <button type="submit" class="boton-secundario" style="width: 100%; border: none; cursor: pointer;">Registrarme</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="contenedor-pie">
+            <div class="columna-pie">
+                <img src="Accest/img/logo1.png" alt="Logo Mascotas" class="logo-pie">
+            </div>
+            <div class="columna-pie">
+                <h3>SOBRE NOSOTROS</h3>
+                <p>Veterinaria dedicada al bienestar integral de animales de compañía, brindando salud y amor.</p><br>
+                <p>Horarios: Lun - Sáb, 08:00 - 20:00</p>
+                <p>Tel: +591 70000000</p>
+            </div>
+            <div class="columna-pie">
+                <h3>Redes Sociales</h3>
+                <div class="iconos-sociales">
+    <a href="#" class="icono-social" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+    <a href="#" class="icono-social" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    <a href="#" class="icono-social" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+    <a href="#" class="icono-social" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+</div>
+            </div>
+        </div>
+        <div class="derechos-autor">
+            © 2026 Veterinaria Huellitas Felices | Todos los derechos reservados
+        </div>
+    </footer>
+
+    <!-- Script Integrado con tus Funciones -->
+    <script>
+        // Control de Intentos e Inicio de Sesión
+        let intentos = 0;
+
+        function sesion(event) {
+            event.preventDefault();
+            let u = document.getElementById('u').value;
+            let c = document.getElementById('c').value;
+
+            if (u === "yaya" && c === "1234") {
+                alert("Inicio de sesión exitoso");
+                intentos = 0;
+                window.location.href = "index.html";
+            } else {
+                intentos += 1;
+                if (intentos >= 3) {
+                    alert("Se han excedido el número de intentos permitidos. Inténtalo más tarde.");
+                    document.getElementById('loginForm').reset();
+                } else {
+                    alert("Usuario o contraseña incorrectos. Intentos restantes: " + (3 - intentos));
+                }
+            }
+        }
+
+        // Generador de Correo
+        function generarCorreo(n, a, fna) {
+            let pan = n.trim().split(" ");
+            let paa = a.trim().split(" ");
+            let ino = pan.map(p => p[0]).join("");
+
+            if (paa.length === 1) {
+                paa.push(paa[0]);
+            }
+
+            let iap = paa.map(p => p[0]).join("");
+
+            let f = fna.split("-");
+            let fco = f.map(prt => prt.slice(-2)).join("");
+
+            let c = `${ino}${iap}${fco}@gmail.com`;
+            return c.toLowerCase();
+        }
+
+        document.addEventListener("DOMContentLoaded", function() {
+            // Asignar función al evento de inicio de sesión
+            document.getElementById('loginForm').addEventListener('submit', sesion);
+
+            // Control del formulario de registro
+            const formRegistro = document.getElementById("registroForm");
+            const cg = document.getElementById("cg");
+
+            formRegistro.addEventListener("submit", function(event) {
+                event.preventDefault();
+
+                const n = document.getElementById("n").value;
+                const a = document.getElementById("a").value;
+                const fna = document.getElementById("f").value;
+
+                const correoGenerado = generarCorreo(n, a, fna);
+
+                console.log(`Generated Email: ${correoGenerado}`);
+                cg.textContent = `Correo generado: ${correoGenerado}`;
+
+                alert(`¡Registro exitoso!\nTu correo asignado es: ${correoGenerado}`);
+                window.location.href = "index.html";
+            });
+        });
+    </script>
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const toggleBtn = document.getElementById("menuToggle");
+        const navMenu = document.getElementById("enlacesNav");
+
+        if (toggleBtn && navMenu) {
+            toggleBtn.addEventListener("click", function() {
+                navMenu.classList.toggle("activo");
+            });
+        }
+    });
+</script>
+</body>
+</html>

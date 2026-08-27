@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Herramientas y FAQ - Huellitas Felices</title>
+        <link rel="icon" type="image/png" href="Accest/img/logo1.png">
+    <link rel="stylesheet" href="Accest/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .calculadora {
+            background-color: #f1f1f1;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 5px solid var(--color-fucsia);
+        }
+        .formulario-grupo { margin-bottom: 15px; }
+        .formulario-grupo label { display: block; font-weight: bold; margin-bottom: 5px; }
+        .formulario-grupo input, .formulario-grupo select { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;}
+        .resultado { margin-top: 15px; font-weight: bold; color: var(--color-vino); }
+    </style>
+</head>
+<header class="encabezado">
+    <nav class="navegacion">
+        <a href="index.html">
+            <img src="Accest/img/logo3.png" alt="Logo Veterinaria Huellitas Felices" class="logo-nav">
+        </a>
+
+        <!-- Botón Hamburguesa -->
+        <button class="menu-hamburguesa" id="menuToggle" aria-label="Abrir menú">☰</button>
+
+        <ul class="enlaces-nav" id="enlacesNav">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="medicina.html">Medicina General</a></li>
+            <li><a href="promociones.html">Promociones</a></li>
+            <li><a href="perros.html">Adopciones</a></li>
+            <li><a href="faq.html">Preguntas / Herramientas</a></li>
+            <li><a href="login.html" class="boton-acceso">Iniciar Sesión</a></li>
+        </ul>
+    </nav>
+</header>
+<body>
+
+    <!-- PEGA AQUÍ EL <header> DE INDEX.HTML -->
+
+    <main class="principal seccion">
+        <h1 class="titulo-seccion">Herramientas Útiles y Preguntas Frecuentes</h1>
+        
+        <div class="calculadora">
+            <h3>Calculadora de Toxicidad (Chocolate en Perros)</h3>
+            <p>Descubre si la cantidad de chocolate ingerida representa un peligro para tu perro.</p>
+            <br>
+            <div class="formulario-grupo">
+                <label>Peso del perro (en Kilos):</label>
+                <input type="number" id="peso-perro" placeholder="Ej: 10">
+            </div>
+            <div class="formulario-grupo">
+                <label>Tipo de Chocolate:</label>
+                <select id="tipo-chocolate">
+                    <option value="15">Chocolate Blanco (Bajo riesgo)</option>
+                    <option value="150">Chocolate con Leche (Riesgo medio)</option>
+                    <option value="400">Chocolate Negro / Amargo (Alto riesgo)</option>
+                </select>
+            </div>
+            <div class="formulario-grupo">
+                <label>Cantidad Ingerida (en Gramos):</label>
+                <input type="number" id="cantidad-chocolate" placeholder="Ej: 50">
+            </div>
+            <button class="boton-primario" onclick="calcularToxicidad()">Calcular Peligro</button>
+            <div id="resultado-toxicidad" class="resultado"></div>
+        </div>
+
+        <div class="calculadora">
+            <h3>Evaluación de Peso Saludable (Condición Corporal)</h3>
+            <p>Responde para saber el estado de tu mascota.</p>
+            <br>
+            <div class="formulario-grupo">
+                <label>¿Puedes sentir las costillas de tu mascota al acariciar su tórax sin hacer mucha presión?</label>
+                <select id="evaluacion-costillas">
+                    <option value="bajo">No, los huesos se ven a simple vista (Bajo Peso)</option>
+                    <option value="ideal">Sí, se sienten pero no se ven (Peso Ideal)</option>
+                    <option value="alto">No, hay una capa gruesa de grasa (Sobrepeso)</option>
+                </select>
+            </div>
+            <button class="boton-secundario" onclick="evaluarPeso()">Evaluar</button>
+            <div id="resultado-peso" class="resultado"></div>
+        </div>
+    </main>
+
+    <!-- PEGA AQUÍ EL <footer> DE INDEX.HTML -->
+
+    <script>
+        // Logica de Toxicidad (Simplificada para uso general, no médico estricto)
+        function calcularToxicidad() {
+            let peso = document.getElementById('peso-perro').value;
+            let toxicidad = document.getElementById('tipo-chocolate').value;
+            let cantidad = document.getElementById('cantidad-chocolate').value;
+            let cajaResultado = document.getElementById('resultado-toxicidad');
+
+            if(peso > 0 && cantidad > 0) {
+                // Formula basica ficticia para advertencia
+                let nivelRiesgo = (cantidad * toxicidad) / (peso * 100);
+                if(nivelRiesgo < 10) {
+                    cajaResultado.innerHTML = "Riesgo Leve: Observa a tu mascota, podría tener dolor de estómago.";
+                } else if(nivelRiesgo < 40) {
+                    cajaResultado.innerHTML = "Riesgo Moderado: Comunícate con nuestra veterinaria pronto.";
+                } else {
+                    cajaResultado.innerHTML = "Riesgo Grave: ¡Lleva a tu mascota a emergencias inmediatamente!";
+                    cajaResultado.style.color = "red";
+                }
+            } else {
+                cajaResultado.innerHTML = "Por favor ingresa datos válidos.";
+            }
+        }
+
+        // Logica de Peso
+        function evaluarPeso() {
+            let estado = document.getElementById('evaluacion-costillas').value;
+            let resultado = document.getElementById('resultado-peso');
+            
+            if(estado === 'bajo') {
+                resultado.innerHTML = "Tu mascota parece tener bajo peso. Te recomendamos agendar una consulta nutricional.";
+            } else if (estado === 'ideal') {
+                resultado.innerHTML = "¡Felicidades! Tu mascota parece estar en su peso ideal. Sigue así.";
+                resultado.style.color = "green";
+            } else {
+                resultado.innerHTML = "Tu mascota podría tener sobrepeso. Conoce nuestros planes de dieta en la clínica.";
+            }
+        }
+    </script>
+    <footer class="pie-pagina">
+        <div class="contenedor-pie">
+            <div class="columna-pie">
+                <img src="Accest/img/logo1.png" alt="Logo Mascotas" class="logo-pie">
+            </div>
+            <div class="columna-pie">
+                <h3>SOBRE NOSOTROS</h3>
+                <p>Veterinaria dedicada al bienestar integral de animales de compañía, brindando salud y amor.</p><br>
+                <p>Horarios: Lun - Sáb, 08:00 - 20:00</p>
+                <p>Tel: +591 70000000</p>
+            </div>
+            <div class="columna-pie">
+                <h3>Redes Sociales</h3>
+                <div class="iconos-sociales">
+                    <a href="#" class="icono-social" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="icono-social" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="icono-social" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="icono-social" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="derechos-autor">
+            © 2026 Veterinaria Huellitas Felices | Todos los derechos reservados
+        </div>
+    </footer>
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const toggleBtn = document.getElementById("menuToggle");
+        const navMenu = document.getElementById("enlacesNav");
+
+        if (toggleBtn && navMenu) {
+            toggleBtn.addEventListener("click", function() {
+                navMenu.classList.toggle("activo");
+            });
+        }
+    });
+</script>
+</body>
+</html>

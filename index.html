@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veterinaria Huellitas Felices - Inicio</title>
+        <link rel="icon" type="image/png" href="Accest/img/logo1.png">
+    <link rel="stylesheet" href="Accest/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+    <nav class="navegacion">
+        <a href="index.html">
+            <img src="Accest/img/logo3.png" alt="Logo Veterinaria Huellitas Felices" class="logo-nav">
+        </a>
+
+        <!-- Botón Hamburguesa -->
+        <button class="menu-hamburguesa" id="menuToggle" aria-label="Abrir menú">☰</button>
+
+        <ul class="enlaces-nav" id="enlacesNav">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="medicina.html">Medicina General</a></li>
+            <li><a href="promociones.html">Promociones</a></li>
+            <li><a href="perros.html">Adopciones</a></li>
+            <li><a href="faq.html">Preguntas / Herramientas</a></li>
+            <li><a href="login.html" class="boton-acceso">Iniciar Sesión</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <!-- Banner Principal con Redirección Directa -->
+    <section class="banner">
+        <h1>Cuidamos a tus mejores amigos</h1>
+        <p>Atención médica integral, amor y paciencia para cada huellita que entra por nuestra puerta.</p>
+        <div class="botones-banner">
+            <a href="reserva.html" class="boton-primario">Reserva tu cita</a>
+            <a href="perros.html" class="boton-secundario">Adopta hoy</a>
+        </div>
+    </section>
+
+    <main class="principal seccion">
+        <h2 class="titulo-seccion">Nuestros Servicios Principales</h2>
+        <div class="cuadricula-servicios">
+            <div class="tarjeta-servicio">
+                <h3>Consulta General</h3>
+                <p>Chequeos de rutina, diagnósticos y medicina preventiva para perros, gatos y exóticos.</p>
+            </div>
+            <div class="tarjeta-servicio">
+                <h3>Vacunación</h3>
+                <p>Esquemas completos para proteger a tu mascota desde sus primeros meses de vida.</p>
+            </div>
+            <div class="tarjeta-servicio">
+                <h3>Cirugía</h3>
+                <p>Esterilizaciones y procedimientos quirúrgicos con monitoreo seguro y profesional.</p>
+            </div>
+        </div>
+    </main>
+
+    <div class="chatbot-flotante" onclick="abrirChat()">
+        💬
+    </div>
+
+    <footer class="pie-pagina">
+        <div class="contenedor-pie">
+            <div class="columna-pie">
+                <img src="Accest/img/logo1.png" alt="Logo Mascotas" class="logo-pie">
+            </div>
+            <div class="columna-pie">
+                <h3>SOBRE NOSOTROS</h3>
+                <p>Veterinaria dedicada al bienestar integral de animales de compañía, brindando salud y amor.</p><br>
+                <p>Horarios: Lun - Sáb, 08:00 - 20:00</p>
+                <p>Tel: +591 70000000</p>
+            </div>
+            <div class="columna-pie">
+                <h3>Redes Sociales</h3>
+                <div class="iconos-sociales">
+                    <a href="#" class="icono-social" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="icono-social" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="icono-social" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="icono-social" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="derechos-autor">
+            © 2026 Veterinaria Huellitas Felices | Todos los derechos reservados
+        </div>
+    </footer>
+
+    <script>
+        function abrirChat() {
+            alert("¡Hola! Soy el asistente virtual de Huellitas Felices. ¿En qué te puedo ayudar hoy?");
+        }
+    </script>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const toggleBtn = document.getElementById("menuToggle");
+        const navMenu = document.getElementById("enlacesNav");
+
+        if (toggleBtn && navMenu) {
+            toggleBtn.addEventListener("click", function() {
+                navMenu.classList.toggle("activo");
+            });
+        }
+    });
+</script>
+</body>
+
+</html>
